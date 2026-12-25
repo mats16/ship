@@ -40,7 +40,7 @@ git clone https://github.com/mats16/ship.git ~/.cursor/plugins/local/ship
 
 Reload the window, check that all five skills appear in Customize, then type `/` in Agent chat and explicitly select the `ship` skill. Update a local install with `git -C ~/.cursor/plugins/local/ship pull --ff-only` and reload.
 
-For the Grok Build Terminal UI, clone into `~/.grok/plugins/ship` instead, restart Grok, and invoke `/ship`. It also reads existing Claude Code plugins without extra configuration.
+For the Grok Build Terminal UI, run `grok plugin install mats16/ship --trust` (only trust sources you have reviewed), then restart Grok. Open `/plugins`, select `ship` in the **Plugins** tab, and press **Space** if it is disabled. Then invoke `/ship`. Grok also reads existing Claude Code plugins; use the same enable check for those.
 
 For team distribution on Teams or Enterprise, have your team admin import `https://github.com/mats16/ship` through **Dashboard → Plugins & MCPs → Team marketplaces → New marketplace → Import from a repository**. Once it is available in your team's marketplace, open **Customize**, find `ship`, and select **Install** for your project or user account.
 
