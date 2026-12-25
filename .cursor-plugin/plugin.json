@@ -1,0 +1,8 @@
+{
+  "name": "ship",
+  "description": "Simplify a change, run an independent review loop, then open a PR and follow it through CI and review.",
+  "author": { "name": "Kazuki Matsuda" },
+  "license": "MIT",
+  "repository": "https://github.com/mats16/ship",
+  "skills": "./skills"
+}
