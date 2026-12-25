@@ -1,0 +1,11 @@
+{
+  "name": "ship",
+  "owner": { "name": "Kazuki Matsuda" },
+  "plugins": [
+    {
+      "name": "ship",
+      "source": "./",
+      "description": "Agent skills that take a code change to an approved pull request."
+    }
+  ]
+}
